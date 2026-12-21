@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import subprocess as sp
 import tempfile
+import shutil
 import urllib.request
 
 HERE = Path(__file__).resolve().parent
@@ -33,9 +34,15 @@ def obtain(path, url, expected, fetch):
         print('Downloading', path.name, flush=True)
         with tempfile.TemporaryDirectory(dir=path.parent) as temp:
             tmp = Path(temp) / path.name
-            with urllib.request.urlopen(url, timeout=180) as src, tmp.open('xb') as dst:
-                while data := src.read(1024 * 1024):
-                    dst.write(data)
+            # System curl can use the platform trust store independently of Python.
+            if shutil.which('curl'):
+                sp.run(['curl', '-q', '--proto', '=https', '--proto-redir', '=https',
+                        '--fail', '--location', '--silent', '--show-error', '--retry', '2',
+                        '--output', tmp, url], check=True)
+            else:
+                with urllib.request.urlopen(url, timeout=180) as src, tmp.open('xb') as dst:
+                    while data := src.read(1024 * 1024):
+                        dst.write(data)
             require(digest(tmp) == expected, f'Unexpected SHA-256 for downloaded {path.name}')
             os.link(tmp, path)
     require(digest(path) == expected, f'Bad SHA-256 for {path}')
