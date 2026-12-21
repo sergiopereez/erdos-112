@@ -1,0 +1,9 @@
+'K63.Puro.Red31.eleccionGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.diezSAT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.commonCount112' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.commonFive112' depends on axioms: [propext, Classical.choice, Quot.sound]
+K63.Puro.Red31.commonFive112 (four : K63.Puro.Red31.NoFour112) (six : K63.Puro.Red31.NoSix112)
+  (D : K63.OGraph K63.Puro.Red31.Vertices112) (ht : ¬D.HasTT) (hn : D.NoIndepIn Finset.univ 6)
+  (reg : K63.Puro.Red31.Regular65 D Finset.univ) :
+  ∃ v, ∃ w ∈ D.nonIn Finset.univ v, 5 ≤ (D.nbIn Finset.univ v ∩ D.nbIn Finset.univ w).card
+replaying Result112

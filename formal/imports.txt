@@ -1,0 +1,14 @@
+/- Adaptado de MOAI-cloud, Digraph-Ramsey-number, lean/K63/Defs.lean. -/
+import Mathlib.Data.Finset.Card
+import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Data.Fintype.Card
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.FinCases
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Data.Fintype.Pigeonhole
+import Mathlib.Data.Finset.Powerset
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Push
+import Mathlib.Data.Finset.Prod
+import Mathlib.Data.Fintype.EquivFin

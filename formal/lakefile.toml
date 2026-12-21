@@ -1,0 +1,260 @@
+name = "erdos112"
+version = "1.0.0"
+defaultTargets = ["Result112"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "K63"
+
+[[lean_lib]]
+name = "DiezSAT"
+
+[[lean_lib]]
+name = "ReglaSAT"
+
+[[lean_lib]]
+name = "OrdenSAT"
+
+[[lean_lib]]
+name = "Auditoria"
+
+[[lean_lib]]
+name = "CuatroRestantes"
+
+[[lean_lib]]
+name = "ClasificarCuatro"
+
+[[lean_lib]]
+name = "Clasificar"
+
+[[lean_lib]]
+name = "ComprobarSeis"
+
+[[lean_lib]]
+name = "Fichas"
+
+[[lean_lib]]
+name = "ComprobarCuatro"
+
+[[lean_lib]]
+name = "FichasCuatro"
+
+[[lean_lib]]
+name = "RepresentacionIgual"
+
+[[lean_lib]]
+name = "Regla"
+
+[[lean_lib]]
+name = "ParejaRaiz"
+
+[[lean_lib]]
+name = "Raiz"
+
+[[lean_lib]]
+name = "Comun30"
+
+[[lean_lib]]
+name = "Nueve30"
+
+[[lean_lib]]
+name = "Ciclos41"
+
+[[lean_lib]]
+name = "Tope41"
+
+[[lean_lib]]
+name = "Tope42"
+
+[[lean_lib]]
+name = "Regular31"
+
+[[lean_lib]]
+name = "Filas31"
+
+[[lean_lib]]
+name = "Traza31"
+
+[[lean_lib]]
+name = "Resumen31"
+
+[[lean_lib]]
+name = "Blancos31"
+
+[[lean_lib]]
+name = "NoSeis"
+
+[[lean_lib]]
+name = "Grados31"
+
+[[lean_lib]]
+name = "Nucleo31"
+
+[[lean_lib]]
+name = "Rigidez"
+
+[[lean_lib]]
+name = "Ciento"
+
+[[lean_lib]]
+name = "Corte20"
+
+[[lean_lib]]
+name = "Local20"
+
+[[lean_lib]]
+name = "Tipos20"
+
+[[lean_lib]]
+name = "Suma20"
+
+[[lean_lib]]
+name = "Extra20"
+
+[[lean_lib]]
+name = "Extra21"
+
+[[lean_lib]]
+name = "Mejora20"
+
+[[lean_lib]]
+name = "Mejora21"
+
+[[lean_lib]]
+name = "Veintidos"
+
+[[lean_lib]]
+name = "Cortes"
+
+[[lean_lib]]
+name = "Paso"
+
+[[lean_lib]]
+name = "Direct7"
+
+[[lean_lib]]
+name = "Veintiuno"
+
+[[lean_lib]]
+name = "Extra77"
+
+[[lean_lib]]
+name = "Media"
+
+[[lean_lib]]
+name = "Quadratic"
+
+[[lean_lib]]
+name = "Mejora29"
+
+[[lean_lib]]
+name = "PesoFin"
+
+[[lean_lib]]
+name = "Peso"
+
+[[lean_lib]]
+name = "Promedio"
+
+[[lean_lib]]
+name = "Motor"
+
+[[lean_lib]]
+name = "Pares"
+
+[[lean_lib]]
+name = "Privados"
+
+[[lean_lib]]
+name = "Mixto30"
+
+[[lean_lib]]
+name = "CuentaMixta"
+
+[[lean_lib]]
+name = "Defecto30"
+
+[[lean_lib]]
+name = "Regular30"
+
+[[lean_lib]]
+name = "Filas30"
+
+[[lean_lib]]
+name = "LadoMixto"
+
+[[lean_lib]]
+name = "Afinar30"
+
+[[lean_lib]]
+name = "Momento149"
+
+[[lean_lib]]
+name = "Fijos30"
+
+[[lean_lib]]
+name = "Inversion"
+
+[[lean_lib]]
+name = "Nucleo71"
+
+[[lean_lib]]
+name = "Perfil148"
+
+[[lean_lib]]
+name = "Perfil149"
+
+[[lean_lib]]
+name = "Perfil30"
+
+[[lean_lib]]
+name = "Peso147"
+
+[[lean_lib]]
+name = "Representacion"
+
+[[lean_lib]]
+name = "PerfilIgual"
+
+[[lean_lib]]
+name = "SeleccionSeis"
+
+[[lean_lib]]
+name = "CensoOrden"
+
+[[lean_lib]]
+name = "Prioridad"
+
+[[lean_lib]]
+name = "Certificados"
+
+[[lean_lib]]
+name = "CertTipo1"
+
+[[lean_lib]]
+name = "CertBase"
+
+[[lean_lib]]
+name = "CertTipo2"
+
+[[lean_lib]]
+name = "CertTipo3"
+
+[[lean_lib]]
+name = "CertTipo4"
+
+[[lean_lib]]
+name = "UmbralSAT"
+
+[[lean_lib]]
+name = "Result112"
+
