@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.cnf
+*.drat
+*.drat.gz
+*.lrat
+*.olean
+*.olean.*
+*.ilean
+*.dylib
+*.so
+.lake/
+six/assets/
+formal/K63/
+**/scratch/

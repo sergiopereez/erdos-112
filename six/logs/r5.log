@@ -1,0 +1,15 @@
+c reading proof from stdin
+c parsing input formula with 128732 variables and 1530700 clauses
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 1401 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -1402 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 1498 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -1499 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 63283 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -63286 0
+c finished parsing, read 89785559 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 50293 of 1530700 clauses in core                            
+c 132544 of 1879773 lemmas in core using 7517947 resolution steps
+c 0 RAT lemmas in core; 56749 redundant literals in core lemmas
+s VERIFIED
+c verification time: 84.037 seconds

@@ -1,0 +1,212 @@
+[
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r1.cnf",
+    "sha256_cnf": "4a71d940e3b15d0c224fb6a75fc4ab7d6ea911d6052a84e6ed05457583112306",
+    "prueba": "r1.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 30239763,
+    "sha256_archivo": "89df4d0d33e9ad5a1faac497c3d57e472a650b8b60a5641f374a1d321a30b930",
+    "bytes_drat": 82785650,
+    "sha256_drat": "2ccac593b9dc57ce090d7fa9938503e6be1499c88f7d02d08003809139c45731",
+    "segundos_verificacion": 79.2816251669974,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "041de1f89f77b2208479d8cf31fcd53629998c45008649f9c40c8f04ec9a6287",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 87.54185808299735,
+    "solver_exit": 20,
+    "case": 1,
+    "rows": [
+      3,
+      7,
+      25,
+      28,
+      30
+    ]
+  },
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r2.cnf",
+    "sha256_cnf": "58a4cd61a044e4ae013c7a5107a15e7e8072682854280b283a52ac5070531387",
+    "prueba": "r2.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 16075029,
+    "sha256_archivo": "f067f17a21d64eb31c6f9e0d1669c93c0814fa9b4bc13e640ee33e67736315c3",
+    "bytes_drat": 50583657,
+    "sha256_drat": "a8215e3617031fe794ce5df2bfb270b0d9c837b4ee7f056dca29d4ee0170223d",
+    "segundos_verificacion": 15.581343999998353,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "ec6e3cfa45af6a00032d85dd4f0a0f1711a8c2aa8cd8d31d956e7a4c3b309a8a",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 15.659777457996825,
+    "solver_exit": 20,
+    "case": 2,
+    "rows": [
+      3,
+      7,
+      27,
+      28,
+      28
+    ]
+  },
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r3.cnf",
+    "sha256_cnf": "25182a7b1bfe8022707555e6f6c6019233f2534051b67624991bde749d461a0d",
+    "prueba": "r3.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 82172707,
+    "sha256_archivo": "1b15fcf70fa592448295551cc66f5187cef11260fc38d5505c939468e7243b14",
+    "bytes_drat": 192678246,
+    "sha256_drat": "0735dcbc87934b4002c1c570e86b4121e754b163dcd77eb1dc40c15e5c30615f",
+    "segundos_verificacion": 461.40313608299766,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "c18e9563b40f22331dedfc4aad9f452f4f5b2fb9ccc8d155994871e92c5d30f1",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 469.12086729099974,
+    "solver_exit": 20,
+    "case": 3,
+    "rows": [
+      3,
+      13,
+      21,
+      26,
+      30
+    ]
+  },
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r4.cnf",
+    "sha256_cnf": "c98aa59bbf34ba7e38bfbb1f1578b9a284ae39b25b8727eb03d87f0b7f2136ad",
+    "prueba": "r4.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 462585124,
+    "sha256_archivo": "10fd1bb78838acb4494e3da8d1396a72ef4a2e0adddce52db43e88ec87ba9662",
+    "bytes_drat": 933165896,
+    "sha256_drat": "d267c36befd1a3388d5ea85c0b20210ca891f66dd2e440ea2e99f7d09bfcae8b",
+    "segundos_verificacion": 4911.351203166996,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "3981626671305736fa603fd8b902d9f7f101355b3dee3703ada47a6ee08bae8c",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 3062.8278677080016,
+    "solver_exit": 20,
+    "case": 4,
+    "rows": [
+      3,
+      13,
+      22,
+      27,
+      28
+    ]
+  },
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r5.cnf",
+    "sha256_cnf": "7d41ada96535ab75f2ce46df1026abe9c8bdd1d6dcf1bae8cbd2d7c5de743626",
+    "prueba": "r5.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 32562010,
+    "sha256_archivo": "ef9fc0f11e12e7ac7c41339c3ea7ef74d9f74058c6a61711b236600ccaf37199",
+    "bytes_drat": 89785559,
+    "sha256_drat": "d9d45020453a295918b76bd056d0fb3f1c8503adb52034e8ecf2dd6898ef9a04",
+    "segundos_verificacion": 84.0599600409987,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "012521194881103359312ae7809dace497c3f164d8dc58d065245d32b8bd0737",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 107.58386345799954,
+    "solver_exit": 20,
+    "case": 5,
+    "rows": [
+      7,
+      7,
+      25,
+      26,
+      28
+    ]
+  },
+  {
+    "verificador": "drat-trim",
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "cnf": "r6.cnf",
+    "sha256_cnf": "afe9f5ef5e7513b8c2b2f760b3126bbc766ea0ba1f84974b28a89d2b24aeb211",
+    "prueba": "r6.drat.gz",
+    "gzip": true,
+    "bytes_archivo": 810009115,
+    "sha256_archivo": "67ad3ea76b5fb8674cae930253333d2ed4d902645612707ab10b643cd58b5543",
+    "bytes_drat": 1569701781,
+    "sha256_drat": "4d299f4d4663f41da36cf00f74787e9a0c6ea3af700b55f34a6183d3078780a3",
+    "segundos_verificacion": 16768.25886025,
+    "salida": 0,
+    "estados": [
+      "s VERIFIED"
+    ],
+    "sha256_log": "3702d0b0bec82600182aac96d70e0c5f4075060f67d18a70dc4ad2f2be95953a",
+    "errores": [],
+    "verificada": true,
+    "solver_seconds": 6477.481207541001,
+    "solver_exit": 20,
+    "case": 6,
+    "rows": [
+      7,
+      11,
+      21,
+      26,
+      28
+    ]
+  }
+]
