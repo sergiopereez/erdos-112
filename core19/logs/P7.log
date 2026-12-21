@@ -1,0 +1,308 @@
+c reading proof from stdin
+c parsing input formula with 34548 variables and 172379 clauses
+c WARNING: detected and deleted duplicate literal 361 at position 1 of proof line 158233
+c WARNING: detected and deleted duplicate literal -361 at position 1 of proof line 158234
+c WARNING: detected and deleted duplicate literal 362 at position 2 of proof line 158435
+c WARNING: detected and deleted duplicate literal -362 at position 2 of proof line 158436
+c WARNING: detected and deleted duplicate literal 378 at position 2 of proof line 158637
+c WARNING: detected and deleted duplicate literal -378 at position 2 of proof line 158638
+c WARNING: detected and deleted duplicate literal 409 at position 2 of proof line 158857
+c WARNING: detected and deleted duplicate literal -409 at position 2 of proof line 158858
+c WARNING: detected and deleted duplicate literal 410 at position 2 of proof line 159059
+c WARNING: detected and deleted duplicate literal -410 at position 2 of proof line 159060
+c WARNING: detected and deleted duplicate literal 423 at position 2 of proof line 159261
+c WARNING: detected and deleted duplicate literal -423 at position 2 of proof line 159262
+c WARNING: detected and deleted duplicate literal 448 at position 2 of proof line 159481
+c WARNING: detected and deleted duplicate literal -448 at position 2 of proof line 159482
+c WARNING: detected and deleted duplicate literal 449 at position 2 of proof line 159683
+c WARNING: detected and deleted duplicate literal -449 at position 2 of proof line 159684
+c WARNING: detected and deleted duplicate literal 450 at position 2 of proof line 159885
+c WARNING: detected and deleted duplicate literal -450 at position 2 of proof line 159886
+c WARNING: detected and deleted duplicate literal 451 at position 2 of proof line 160087
+c WARNING: detected and deleted duplicate literal -451 at position 2 of proof line 160088
+c WARNING: detected and deleted duplicate literal 452 at position 2 of proof line 160289
+c WARNING: detected and deleted duplicate literal -452 at position 2 of proof line 160290
+c WARNING: detected and deleted duplicate literal 453 at position 2 of proof line 160491
+c WARNING: detected and deleted duplicate literal -453 at position 2 of proof line 160492
+c WARNING: detected and deleted duplicate literal 454 at position 2 of proof line 160693
+c WARNING: detected and deleted duplicate literal -454 at position 2 of proof line 160694
+c WARNING: detected and deleted duplicate literal 455 at position 2 of proof line 160895
+c WARNING: detected and deleted duplicate literal -455 at position 2 of proof line 160896
+c WARNING: detected and deleted duplicate literal 456 at position 2 of proof line 161097
+c WARNING: detected and deleted duplicate literal -456 at position 2 of proof line 161098
+c WARNING: detected and deleted duplicate literal 457 at position 2 of proof line 161299
+c WARNING: detected and deleted duplicate literal -457 at position 2 of proof line 161300
+c WARNING: detected and deleted duplicate literal 458 at position 2 of proof line 161501
+c WARNING: detected and deleted duplicate literal -458 at position 2 of proof line 161502
+c WARNING: detected and deleted duplicate literal 459 at position 2 of proof line 161649
+c WARNING: detected and deleted duplicate literal -459 at position 2 of proof line 161650
+c WARNING: detected and deleted duplicate literal 460 at position 2 of proof line 161851
+c WARNING: detected and deleted duplicate literal -460 at position 2 of proof line 161852
+c WARNING: detected and deleted duplicate literal 461 at position 2 of proof line 162053
+c WARNING: detected and deleted duplicate literal -461 at position 2 of proof line 162054
+c WARNING: detected and deleted duplicate literal 462 at position 2 of proof line 162255
+c WARNING: detected and deleted duplicate literal -462 at position 2 of proof line 162256
+c WARNING: detected and deleted duplicate literal 463 at position 2 of proof line 162457
+c WARNING: detected and deleted duplicate literal -463 at position 2 of proof line 162458
+c WARNING: detected and deleted duplicate literal 464 at position 2 of proof line 162659
+c WARNING: detected and deleted duplicate literal -464 at position 2 of proof line 162660
+c WARNING: detected and deleted duplicate literal 465 at position 2 of proof line 162861
+c WARNING: detected and deleted duplicate literal -465 at position 2 of proof line 162862
+c WARNING: detected and deleted duplicate literal 466 at position 2 of proof line 163063
+c WARNING: detected and deleted duplicate literal -466 at position 2 of proof line 163064
+c WARNING: detected and deleted duplicate literal 467 at position 2 of proof line 163265
+c WARNING: detected and deleted duplicate literal -467 at position 2 of proof line 163266
+c WARNING: detected and deleted duplicate literal 468 at position 2 of proof line 163467
+c WARNING: detected and deleted duplicate literal -468 at position 2 of proof line 163468
+c WARNING: detected and deleted duplicate literal 469 at position 2 of proof line 163621
+c WARNING: detected and deleted duplicate literal -469 at position 2 of proof line 163622
+c WARNING: detected and deleted duplicate literal 470 at position 2 of proof line 163823
+c WARNING: detected and deleted duplicate literal -470 at position 2 of proof line 163824
+c WARNING: detected and deleted duplicate literal 471 at position 2 of proof line 164025
+c WARNING: detected and deleted duplicate literal -471 at position 2 of proof line 164026
+c WARNING: detected and deleted duplicate literal 472 at position 2 of proof line 164227
+c WARNING: detected and deleted duplicate literal -472 at position 2 of proof line 164228
+c WARNING: detected and deleted duplicate literal 473 at position 2 of proof line 164429
+c WARNING: detected and deleted duplicate literal -473 at position 2 of proof line 164430
+c WARNING: detected and deleted duplicate literal 474 at position 2 of proof line 164631
+c WARNING: detected and deleted duplicate literal -474 at position 2 of proof line 164632
+c WARNING: detected and deleted duplicate literal 475 at position 2 of proof line 164833
+c WARNING: detected and deleted duplicate literal -475 at position 2 of proof line 164834
+c WARNING: detected and deleted duplicate literal 476 at position 2 of proof line 165035
+c WARNING: detected and deleted duplicate literal -476 at position 2 of proof line 165036
+c WARNING: detected and deleted duplicate literal 477 at position 2 of proof line 165237
+c WARNING: detected and deleted duplicate literal -477 at position 2 of proof line 165238
+c WARNING: detected and deleted duplicate literal 478 at position 2 of proof line 165397
+c WARNING: detected and deleted duplicate literal -478 at position 2 of proof line 165398
+c WARNING: detected and deleted duplicate literal 479 at position 2 of proof line 165599
+c WARNING: detected and deleted duplicate literal -479 at position 2 of proof line 165600
+c WARNING: detected and deleted duplicate literal 480 at position 2 of proof line 165801
+c WARNING: detected and deleted duplicate literal -480 at position 2 of proof line 165802
+c WARNING: detected and deleted duplicate literal 481 at position 2 of proof line 166003
+c WARNING: detected and deleted duplicate literal -481 at position 2 of proof line 166004
+c WARNING: detected and deleted duplicate literal 482 at position 2 of proof line 166205
+c WARNING: detected and deleted duplicate literal -482 at position 2 of proof line 166206
+c WARNING: detected and deleted duplicate literal 483 at position 2 of proof line 166407
+c WARNING: detected and deleted duplicate literal -483 at position 2 of proof line 166408
+c WARNING: detected and deleted duplicate literal 484 at position 2 of proof line 166609
+c WARNING: detected and deleted duplicate literal -484 at position 2 of proof line 166610
+c WARNING: detected and deleted duplicate literal 485 at position 2 of proof line 166811
+c WARNING: detected and deleted duplicate literal -485 at position 2 of proof line 166812
+c WARNING: detected and deleted duplicate literal 486 at position 2 of proof line 166977
+c WARNING: detected and deleted duplicate literal -486 at position 2 of proof line 166978
+c WARNING: detected and deleted duplicate literal 487 at position 2 of proof line 167179
+c WARNING: detected and deleted duplicate literal -487 at position 2 of proof line 167180
+c WARNING: detected and deleted duplicate literal 488 at position 2 of proof line 167381
+c WARNING: detected and deleted duplicate literal -488 at position 2 of proof line 167382
+c WARNING: detected and deleted duplicate literal 489 at position 2 of proof line 167583
+c WARNING: detected and deleted duplicate literal -489 at position 2 of proof line 167584
+c WARNING: detected and deleted duplicate literal 490 at position 2 of proof line 167785
+c WARNING: detected and deleted duplicate literal -490 at position 2 of proof line 167786
+c WARNING: detected and deleted duplicate literal 491 at position 2 of proof line 167987
+c WARNING: detected and deleted duplicate literal -491 at position 2 of proof line 167988
+c WARNING: detected and deleted duplicate literal 492 at position 2 of proof line 168189
+c WARNING: detected and deleted duplicate literal -492 at position 2 of proof line 168190
+c WARNING: detected and deleted duplicate literal 493 at position 2 of proof line 168361
+c WARNING: detected and deleted duplicate literal -493 at position 2 of proof line 168362
+c WARNING: detected and deleted duplicate literal 494 at position 2 of proof line 168563
+c WARNING: detected and deleted duplicate literal -494 at position 2 of proof line 168564
+c WARNING: detected and deleted duplicate literal 495 at position 2 of proof line 168765
+c WARNING: detected and deleted duplicate literal -495 at position 2 of proof line 168766
+c WARNING: detected and deleted duplicate literal 496 at position 2 of proof line 168967
+c WARNING: detected and deleted duplicate literal -496 at position 2 of proof line 168968
+c WARNING: detected and deleted duplicate literal 497 at position 2 of proof line 169169
+c WARNING: detected and deleted duplicate literal -497 at position 2 of proof line 169170
+c WARNING: detected and deleted duplicate literal 498 at position 2 of proof line 169371
+c WARNING: detected and deleted duplicate literal -498 at position 2 of proof line 169372
+c WARNING: detected and deleted duplicate literal 499 at position 2 of proof line 169549
+c WARNING: detected and deleted duplicate literal -499 at position 2 of proof line 169550
+c WARNING: detected and deleted duplicate literal 500 at position 2 of proof line 169751
+c WARNING: detected and deleted duplicate literal -500 at position 2 of proof line 169752
+c WARNING: detected and deleted duplicate literal 501 at position 2 of proof line 169953
+c WARNING: detected and deleted duplicate literal -501 at position 2 of proof line 169954
+c WARNING: detected and deleted duplicate literal 502 at position 2 of proof line 170155
+c WARNING: detected and deleted duplicate literal -502 at position 2 of proof line 170156
+c WARNING: detected and deleted duplicate literal 503 at position 2 of proof line 170357
+c WARNING: detected and deleted duplicate literal -503 at position 2 of proof line 170358
+c WARNING: detected and deleted duplicate literal 504 at position 2 of proof line 170541
+c WARNING: detected and deleted duplicate literal -504 at position 2 of proof line 170542
+c WARNING: detected and deleted duplicate literal 505 at position 2 of proof line 170743
+c WARNING: detected and deleted duplicate literal -505 at position 2 of proof line 170744
+c WARNING: detected and deleted duplicate literal 506 at position 2 of proof line 170945
+c WARNING: detected and deleted duplicate literal -506 at position 2 of proof line 170946
+c WARNING: detected and deleted duplicate literal 507 at position 2 of proof line 171147
+c WARNING: detected and deleted duplicate literal -507 at position 2 of proof line 171148
+c WARNING: detected and deleted duplicate literal 508 at position 2 of proof line 171337
+c WARNING: detected and deleted duplicate literal -508 at position 2 of proof line 171338
+c WARNING: detected and deleted duplicate literal 509 at position 2 of proof line 171539
+c WARNING: detected and deleted duplicate literal -509 at position 2 of proof line 171540
+c WARNING: detected and deleted duplicate literal 510 at position 2 of proof line 171741
+c WARNING: detected and deleted duplicate literal -510 at position 2 of proof line 171742
+c WARNING: detected and deleted duplicate literal 511 at position 2 of proof line 171937
+c WARNING: detected and deleted duplicate literal -511 at position 2 of proof line 171938
+c WARNING: detected and deleted duplicate literal 512 at position 2 of proof line 172139
+c WARNING: detected and deleted duplicate literal -512 at position 2 of proof line 172140
+c WARNING: detected and deleted duplicate literal 513 at position 2 of proof line 172341
+c WARNING: detected and deleted duplicate literal -513 at position 2 of proof line 172342
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 871 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -874 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 872 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -873 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 926 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -929 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 927 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -928 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 993 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -996 0
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -994 0
+c WARNING: detected and deleted duplicate literal 361 at position 1 of proof line 221594
+c WARNING: detected and deleted duplicate literal -361 at position 1 of proof line 221595
+c WARNING: detected and deleted duplicate literal 362 at position 2 of proof line 221632
+c WARNING: detected and deleted duplicate literal -362 at position 2 of proof line 221633
+c WARNING: detected and deleted duplicate literal 378 at position 2 of proof line 221670
+c WARNING: detected and deleted duplicate literal -378 at position 2 of proof line 221671
+c WARNING: detected and deleted duplicate literal 409 at position 2 of proof line 221684
+c WARNING: detected and deleted duplicate literal -409 at position 2 of proof line 221685
+c WARNING: detected and deleted duplicate literal 410 at position 2 of proof line 221716
+c WARNING: detected and deleted duplicate literal -410 at position 2 of proof line 221717
+c WARNING: detected and deleted duplicate literal 423 at position 2 of proof line 221748
+c WARNING: detected and deleted duplicate literal -423 at position 2 of proof line 221749
+c WARNING: detected and deleted duplicate literal 448 at position 2 of proof line 221756
+c WARNING: detected and deleted duplicate literal -448 at position 2 of proof line 221758
+c WARNING: detected and deleted duplicate literal 449 at position 2 of proof line 221761
+c WARNING: detected and deleted duplicate literal -449 at position 2 of proof line 221763
+c WARNING: detected and deleted duplicate literal 450 at position 2 of proof line 221766
+c WARNING: detected and deleted duplicate literal -450 at position 2 of proof line 221768
+c WARNING: detected and deleted duplicate literal 451 at position 2 of proof line 221771
+c WARNING: detected and deleted duplicate literal -451 at position 2 of proof line 221773
+c WARNING: detected and deleted duplicate literal 452 at position 2 of proof line 221776
+c WARNING: detected and deleted duplicate literal -452 at position 2 of proof line 221778
+c WARNING: detected and deleted duplicate literal 453 at position 2 of proof line 221781
+c WARNING: detected and deleted duplicate literal -453 at position 2 of proof line 221783
+c WARNING: detected and deleted duplicate literal 454 at position 2 of proof line 221786
+c WARNING: detected and deleted duplicate literal -454 at position 2 of proof line 221788
+c WARNING: detected and deleted duplicate literal 455 at position 2 of proof line 221791
+c WARNING: detected and deleted duplicate literal -455 at position 2 of proof line 221793
+c WARNING: detected and deleted duplicate literal 456 at position 2 of proof line 221796
+c WARNING: detected and deleted duplicate literal -456 at position 2 of proof line 221798
+c WARNING: detected and deleted duplicate literal 457 at position 2 of proof line 221801
+c WARNING: detected and deleted duplicate literal -457 at position 2 of proof line 221803
+c WARNING: detected and deleted duplicate literal 458 at position 2 of proof line 221806
+c WARNING: detected and deleted duplicate literal -458 at position 2 of proof line 221808
+c WARNING: detected and deleted duplicate literal 459 at position 2 of proof line 221811
+c WARNING: detected and deleted duplicate literal -459 at position 2 of proof line 221813
+c WARNING: detected and deleted duplicate literal 460 at position 2 of proof line 221816
+c WARNING: detected and deleted duplicate literal -460 at position 2 of proof line 221818
+c WARNING: detected and deleted duplicate literal 461 at position 2 of proof line 221821
+c WARNING: detected and deleted duplicate literal -461 at position 2 of proof line 221823
+c WARNING: detected and deleted duplicate literal 462 at position 2 of proof line 221826
+c WARNING: detected and deleted duplicate literal -462 at position 2 of proof line 221828
+c WARNING: detected and deleted duplicate literal 463 at position 2 of proof line 221831
+c WARNING: detected and deleted duplicate literal -463 at position 2 of proof line 221833
+c WARNING: detected and deleted duplicate literal 464 at position 2 of proof line 221836
+c WARNING: detected and deleted duplicate literal -464 at position 2 of proof line 221838
+c WARNING: detected and deleted duplicate literal 465 at position 2 of proof line 221841
+c WARNING: detected and deleted duplicate literal -465 at position 2 of proof line 221843
+c WARNING: detected and deleted duplicate literal 466 at position 2 of proof line 221846
+c WARNING: detected and deleted duplicate literal -466 at position 2 of proof line 221848
+c WARNING: detected and deleted duplicate literal 467 at position 2 of proof line 221851
+c WARNING: detected and deleted duplicate literal -467 at position 2 of proof line 221853
+c WARNING: detected and deleted duplicate literal 468 at position 2 of proof line 221856
+c WARNING: detected and deleted duplicate literal -468 at position 2 of proof line 221858
+c WARNING: detected and deleted duplicate literal 469 at position 2 of proof line 221861
+c WARNING: detected and deleted duplicate literal -469 at position 2 of proof line 221863
+c WARNING: detected and deleted duplicate literal 470 at position 2 of proof line 221866
+c WARNING: detected and deleted duplicate literal -470 at position 2 of proof line 221868
+c WARNING: detected and deleted duplicate literal 471 at position 2 of proof line 221871
+c WARNING: detected and deleted duplicate literal -471 at position 2 of proof line 221873
+c WARNING: detected and deleted duplicate literal 472 at position 2 of proof line 221876
+c WARNING: detected and deleted duplicate literal -472 at position 2 of proof line 221878
+c WARNING: detected and deleted duplicate literal 473 at position 2 of proof line 221881
+c WARNING: detected and deleted duplicate literal -473 at position 2 of proof line 221883
+c WARNING: detected and deleted duplicate literal 474 at position 2 of proof line 221886
+c WARNING: detected and deleted duplicate literal -474 at position 2 of proof line 221888
+c WARNING: detected and deleted duplicate literal 475 at position 2 of proof line 221891
+c WARNING: detected and deleted duplicate literal -475 at position 2 of proof line 221893
+c WARNING: detected and deleted duplicate literal 476 at position 2 of proof line 221896
+c WARNING: detected and deleted duplicate literal -476 at position 2 of proof line 221898
+c WARNING: detected and deleted duplicate literal 477 at position 2 of proof line 221901
+c WARNING: detected and deleted duplicate literal -477 at position 2 of proof line 221903
+c WARNING: detected and deleted duplicate literal 478 at position 2 of proof line 221906
+c WARNING: detected and deleted duplicate literal -478 at position 2 of proof line 221908
+c WARNING: detected and deleted duplicate literal 479 at position 2 of proof line 221911
+c WARNING: detected and deleted duplicate literal -479 at position 2 of proof line 221913
+c WARNING: detected and deleted duplicate literal 480 at position 2 of proof line 221916
+c WARNING: detected and deleted duplicate literal -480 at position 2 of proof line 221918
+c WARNING: detected and deleted duplicate literal 481 at position 2 of proof line 221921
+c WARNING: detected and deleted duplicate literal -481 at position 2 of proof line 221923
+c WARNING: detected and deleted duplicate literal 482 at position 2 of proof line 221926
+c WARNING: detected and deleted duplicate literal -482 at position 2 of proof line 221928
+c WARNING: detected and deleted duplicate literal 483 at position 2 of proof line 221931
+c WARNING: detected and deleted duplicate literal -483 at position 2 of proof line 221933
+c WARNING: detected and deleted duplicate literal 484 at position 2 of proof line 221936
+c WARNING: detected and deleted duplicate literal -484 at position 2 of proof line 221938
+c WARNING: detected and deleted duplicate literal 485 at position 2 of proof line 221941
+c WARNING: detected and deleted duplicate literal -485 at position 2 of proof line 221943
+c WARNING: detected and deleted duplicate literal 486 at position 2 of proof line 221946
+c WARNING: detected and deleted duplicate literal -486 at position 2 of proof line 221948
+c WARNING: detected and deleted duplicate literal 487 at position 2 of proof line 221951
+c WARNING: detected and deleted duplicate literal -487 at position 2 of proof line 221953
+c WARNING: detected and deleted duplicate literal 488 at position 2 of proof line 221956
+c WARNING: detected and deleted duplicate literal -488 at position 2 of proof line 221958
+c WARNING: detected and deleted duplicate literal 489 at position 2 of proof line 221961
+c WARNING: detected and deleted duplicate literal -489 at position 2 of proof line 221963
+c WARNING: detected and deleted duplicate literal 490 at position 2 of proof line 221966
+c WARNING: detected and deleted duplicate literal -490 at position 2 of proof line 221968
+c WARNING: detected and deleted duplicate literal 491 at position 2 of proof line 221971
+c WARNING: detected and deleted duplicate literal -491 at position 2 of proof line 221973
+c WARNING: detected and deleted duplicate literal 492 at position 2 of proof line 221976
+c WARNING: detected and deleted duplicate literal -492 at position 2 of proof line 221978
+c WARNING: detected and deleted duplicate literal 493 at position 2 of proof line 221981
+c WARNING: detected and deleted duplicate literal -493 at position 2 of proof line 221983
+c WARNING: detected and deleted duplicate literal 494 at position 2 of proof line 221986
+c WARNING: detected and deleted duplicate literal -494 at position 2 of proof line 221988
+c WARNING: detected and deleted duplicate literal 495 at position 2 of proof line 221991
+c WARNING: detected and deleted duplicate literal -495 at position 2 of proof line 221993
+c WARNING: detected and deleted duplicate literal 496 at position 2 of proof line 221996
+c WARNING: detected and deleted duplicate literal -496 at position 2 of proof line 221998
+c WARNING: detected and deleted duplicate literal 497 at position 2 of proof line 222001
+c WARNING: detected and deleted duplicate literal -497 at position 2 of proof line 222003
+c WARNING: detected and deleted duplicate literal 498 at position 2 of proof line 222006
+c WARNING: detected and deleted duplicate literal -498 at position 2 of proof line 222008
+c WARNING: detected and deleted duplicate literal 499 at position 2 of proof line 222011
+c WARNING: detected and deleted duplicate literal -499 at position 2 of proof line 222013
+c WARNING: detected and deleted duplicate literal 500 at position 2 of proof line 222016
+c WARNING: detected and deleted duplicate literal -500 at position 2 of proof line 222018
+c WARNING: detected and deleted duplicate literal 501 at position 2 of proof line 222021
+c WARNING: detected and deleted duplicate literal -501 at position 2 of proof line 222023
+c WARNING: detected and deleted duplicate literal 502 at position 2 of proof line 222026
+c WARNING: detected and deleted duplicate literal -502 at position 2 of proof line 222028
+c WARNING: detected and deleted duplicate literal 503 at position 2 of proof line 222031
+c WARNING: detected and deleted duplicate literal -503 at position 2 of proof line 222033
+c WARNING: detected and deleted duplicate literal 504 at position 2 of proof line 222036
+c WARNING: detected and deleted duplicate literal -504 at position 2 of proof line 222038
+c WARNING: detected and deleted duplicate literal 505 at position 2 of proof line 222041
+c WARNING: detected and deleted duplicate literal -505 at position 2 of proof line 222043
+c WARNING: detected and deleted duplicate literal 506 at position 2 of proof line 222046
+c WARNING: detected and deleted duplicate literal -506 at position 2 of proof line 222048
+c WARNING: detected and deleted duplicate literal 507 at position 2 of proof line 222051
+c WARNING: detected and deleted duplicate literal -507 at position 2 of proof line 222053
+c WARNING: detected and deleted duplicate literal 508 at position 2 of proof line 222056
+c WARNING: detected and deleted duplicate literal -508 at position 2 of proof line 222058
+c WARNING: detected and deleted duplicate literal 509 at position 2 of proof line 222061
+c WARNING: detected and deleted duplicate literal -509 at position 2 of proof line 222063
+c WARNING: detected and deleted duplicate literal 510 at position 2 of proof line 222066
+c WARNING: detected and deleted duplicate literal -510 at position 2 of proof line 222068
+c WARNING: detected and deleted duplicate literal 511 at position 2 of proof line 222071
+c WARNING: detected and deleted duplicate literal -511 at position 2 of proof line 222073
+c WARNING: detected and deleted duplicate literal 512 at position 2 of proof line 222076
+c WARNING: detected and deleted duplicate literal -512 at position 2 of proof line 222078
+c WARNING: detected and deleted duplicate literal 513 at position 2 of proof line 222081
+c WARNING: detected and deleted duplicate literal -513 at position 2 of proof line 222083
+c finished parsing, read 1712097 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 5874 of 172379 clauses in core                            
+c 1269 of 48953 lemmas in core using 113351 resolution steps
+c 0 RAT lemmas in core; 235 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.614 seconds

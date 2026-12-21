@@ -1,0 +1,28 @@
+'K63.Puro.Red31.densidad19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.alto57' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Diecinueve
+'K63.Puro.Red31.Piso.cinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.Piso.seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.Piso.casos' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Minimos
+'K63.Puro.Red31.Piso.cuatroCasos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K63.Puro.Red31.Piso.minimoCinco' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PisoBajo
+'K63.Puro.Red31.Core19.available' depends on axioms: [propext, Quot.sound]
+'K63.Puro.Red31.Core19.flipCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cyclic19
+'K63.Puro.Red31.Core19.block58' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Blocks58
+'K63.Puro.Red31.Core19.core59' depends on axioms: [propext, Classical.choice, Quot.sound]
+K63.Puro.Red31.Core19.Seven : Prop
+K63.Puro.Red31.Core19.core59 (s : K63.Puro.Red31.Core19.Seven) (t : K63.Puro.Red31.Core19.Two)
+  (D : K63.Puro.Red31.Core19.Graph) (ht : ¬K63.OGraph.HasTT D) (hn : K63.OGraph.NoIndepIn D Finset.univ 6)
+  (v : K63.Puro.Red31.Core19.Vertex) (d : K63.OGraph.degIn D Finset.univ v = 10) :
+  59 ≤ K63.OGraph.arcsIn D (K63.OGraph.nonIn D Finset.univ v)
+replaying CoreResult
+'K63.Puro.Red31.Core19.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+K63.Puro.Red31.Core19.examples (b : Bool) :
+  ¬(K63.Puro.Red31.Core19.sample b).HasTT ∧
+    (K63.Puro.Red31.Core19.sample b).NoIndepIn Finset.univ 5 ∧
+      (K63.Puro.Red31.Core19.sample b).arcsIn Finset.univ = if b = true then 58 else 57
+replaying Examples19

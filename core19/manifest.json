@@ -1,0 +1,254 @@
+[
+  {
+    "bytes_archivo": 2648633,
+    "bytes_drat": 6019018,
+    "case": "P5",
+    "cnf": "P5.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density57",
+    "prueba": "P5.drat.gz",
+    "salida": 0,
+    "sat_seconds": 9.31564998626709,
+    "segundos_verificacion": 5.155609083005402,
+    "sha256_archivo": "baf3df9de86d2f53c1cd0ce5b5ca962c4e07d0ee907148d2170dc9f13ae178ea",
+    "sha256_cnf": "d9bb691340362e83748732f2fca701eb729ab5709cee831cd4b91632c37ad1f4",
+    "sha256_drat": "b33638efebf4b96b7625d4ea4fedcdf23d664686bb3f20238352dc14b66cf772",
+    "sha256_log": "53fd31c23f80faa3dde3e420877d5e7ebb0719510588cc1114fa6d202f46a319",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 710015,
+    "bytes_drat": 1616016,
+    "case": "P6",
+    "cnf": "P6.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density57",
+    "prueba": "P6.drat.gz",
+    "salida": 0,
+    "sat_seconds": 3.216829299926758,
+    "segundos_verificacion": 3.861872209003195,
+    "sha256_archivo": "b20e8aac5b719ce953779519e90d4f10a467aa54ade6c68b0169d9836bbe951b",
+    "sha256_cnf": "c8ea26bcac856308adbe6b46d9c42980607638fa1e6fcb5cb5adcb29789d74ae",
+    "sha256_drat": "172ac891fcc1d2a53402790f0e50d542b13d28fdb0ea41b0ea6a790fcf1e0fc5",
+    "sha256_log": "b068bd5aa42ff4f966249f3d3e62efc1bf597a5eaacd165dc15b28b53a790729",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 711338,
+    "bytes_drat": 1712097,
+    "case": "P7",
+    "cnf": "P7.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density57",
+    "prueba": "P7.drat.gz",
+    "salida": 0,
+    "sat_seconds": 0.5654830932617188,
+    "segundos_verificacion": 0.6277083339955425,
+    "sha256_archivo": "1e24f349235c5a15ca5663fc5ede6a0dbbb245f195c481f9f1afa25af7df59f9",
+    "sha256_cnf": "84e2f04e652d0b0b2264301a79e0c0909cf6b1ef0961c17dde3dbad24d192638",
+    "sha256_drat": "77e9d7f56855a3aa712d2722bf6d0aae150d6c85047730c61c99479641698e72",
+    "sha256_log": "a86d58d317653f29e5d3c63366ca6b2d03bef9a3157869ec38c7e66d95e56589",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 4081844,
+    "bytes_drat": 12194643,
+    "case": "E10",
+    "cnf": "E10.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "extend57",
+    "prueba": "E10.drat.gz",
+    "salida": 0,
+    "sat_seconds": 3.9152047634124756,
+    "segundos_verificacion": 3.654536124995502,
+    "sha256_archivo": "8656634c0ca304b2509e231b0573a1d9ead9e4247e3a4048ebcc591a2755bf09",
+    "sha256_cnf": "3137dbf046e9057138509c65338845a304f9f32531edcaf67c0f69850390c43b",
+    "sha256_drat": "366808a55e22cfe693a3138fd5cb6aadb67458fad9f8674318829ba2c50e16b8",
+    "sha256_log": "0e044c16620670af36ac31b78521ce102a3bcd1966d1641e40e0bf5fc08c38a1",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 481196,
+    "bytes_drat": 1238163,
+    "case": "P5842",
+    "cnf": "P5842.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density58",
+    "prueba": "P5842.drat.gz",
+    "salida": 0,
+    "sat_seconds": 1.3139078617095947,
+    "segundos_verificacion": 0.8107890000028419,
+    "sha256_archivo": "23026c1d712ec493f93f79185f55321fd1b1466edf19ab90b606174204655dd0",
+    "sha256_cnf": "6ed767f7440c610561ac849692a612b3d99c4b1c843e99ee0913aa2f2a734347",
+    "sha256_drat": "efe7496ac4de9009a4fae0bae70991887ec1ef0959176feb83c67357869d4dd2",
+    "sha256_log": "76dfb28a414c5233b152f8af8b747f23700abf6ffd274dc893407d986ed44010",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 20468095,
+    "bytes_drat": 46818762,
+    "case": "P5853",
+    "cnf": "P5853.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density58",
+    "prueba": "P5853.drat.gz",
+    "salida": 0,
+    "sat_seconds": 223.83403205871582,
+    "segundos_verificacion": 191.44099345799623,
+    "sha256_archivo": "c41a43a9f15434cc148f43e0a9240284b5ee5872f42bdbf248e5536f83cbb550",
+    "sha256_cnf": "b22da1dbdcc392cbe5e45a33195c57378b3cc121e578e25240fba82c793a44a4",
+    "sha256_drat": "17fb5fa64267314293ed2d96bcdeb3d8ed32dd5e2c5df132266f9c98ddc9404b",
+    "sha256_log": "b4bdfa5c0d5d50c1c8fe5a231d73e4f011e58c99bc990b64ab816cff940c6c60",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 1116329,
+    "bytes_drat": 2784814,
+    "case": "P5884",
+    "cnf": "P5884.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density58",
+    "prueba": "P5884.drat.gz",
+    "salida": 0,
+    "sat_seconds": 4.092433929443359,
+    "segundos_verificacion": 4.118368791001558,
+    "sha256_archivo": "8bbe5a8ac6f81c31275c1a05adc0050ffacb3c838f3caaa2f4d3ffe56ef7a219",
+    "sha256_cnf": "530bb14c0c7b2fee2b846e63af2711e7f228c2412bd178cc7f2c2cd38e5e06d6",
+    "sha256_drat": "f4f74b64cc20cf0caaf95f824b0b0b199e2e7863a19690e5e9b5d5aea2a2ad8e",
+    "sha256_log": "499a0257088e2417a03e644c977c8b5f50b23a2132d802255b63e7e5867c020d",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 12945401,
+    "bytes_drat": 28483360,
+    "case": "P5874",
+    "cnf": "P5874.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "density58",
+    "prueba": "P5874.drat.gz",
+    "salida": 0,
+    "sat_seconds": 126.47044897079468,
+    "segundos_verificacion": 116.49297425000259,
+    "sha256_archivo": "1f0caf4fd86c3ad9223e7e2912b8e2b42ee7891abacd6707c3168df877b0b5fb",
+    "sha256_cnf": "71bcfafcb97db4bf7266aedc03e995ddff6bca9cd15bfac32a3f81945950b177",
+    "sha256_drat": "1976f3159af7ddc70693b8229aa5941c13d8cbb92cc27c2d20dab91e27615ecc",
+    "sha256_log": "c96cb4b75b2d13b366f9ea6c691e7098e03a6c72c8661df29616f01b038cd62e",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  },
+  {
+    "bytes_archivo": 11101861,
+    "bytes_drat": 36676243,
+    "case": "E5874",
+    "cnf": "E5874.cnf",
+    "errores": [],
+    "estados": [
+      "s VERIFIED"
+    ],
+    "gzip": true,
+    "opciones": [
+      "-i",
+      "-t",
+      "2147483647"
+    ],
+    "program": "extend58",
+    "prueba": "E5874.drat.gz",
+    "salida": 0,
+    "sat_seconds": 11.858957767486572,
+    "segundos_verificacion": 15.940583374998823,
+    "sha256_archivo": "fdc77bead3dea6db0182d67933931dba565841129b6b38a79bf6e03793ff84fb",
+    "sha256_cnf": "45d28a03d776b04c1eaedc1251c3cc2553293388756029014fdb990e863f7f3b",
+    "sha256_drat": "c12f23037d2d31267428f541dc739e42bd1f94a55fcc9465e2f74d10def8fdb8",
+    "sha256_log": "1157465ec3d14c8b410c999d252b6e72286416222b7346c434997515ba9c4d31",
+    "sha256_verificador": "bb37b55681acf15ca85057dbbb84224abe1230b453288ff83780de9055f6948d",
+    "verificada": true,
+    "verificador": "drat-trim"
+  }
+]
